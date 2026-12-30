@@ -1,5 +1,7 @@
 # Numerical Thermal Analysis of a Variable-Area Fin
 
+> **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
+
 ## Project overview
 
 This project uses numerical methods to analyze heat transfer along a fin whose cross-section varies with position. A Python application evaluates a Bessel-function-based reference temperature profile, finds positions corresponding to target temperatures, interpolates the resulting samples, and calculates heat flux from the temperature gradient. A Flask interface provides input controls, tables, accuracy summaries, and an interactive three-dimensional view.
