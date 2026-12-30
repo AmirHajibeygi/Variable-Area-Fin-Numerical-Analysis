@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="figures/temperature-view.png" alt="Visualization of the calculated axial temperature profile; not a 3D conduction solution." width="680">
+
+<sub>Visualization of the calculated axial temperature profile; not a 3D conduction solution.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How can the temperature profile and heat flux of a variable-area fin be evaluated numerically? |
+| **Method** | Use Bessel-series reference functions, polynomial root finding and cubic spline interpolation. |
+| **Result and scope** | The example compares computed quantities against the implemented reference; independent validation and convergence checks remain necessary. |
+
+**Contents:** [Project overview](#project-overview) · [Physical problem](#physical-problem) · [Numerical methods](#numerical-methods) · [Results and interpretation](#results-and-interpretation) · [Application workflow](#application-workflow) · [Files and requirements](#files-and-requirements) · [Scope and limitations](#scope-and-limitations)
+
+**Related projects:** [2D fin study](https://github.com/AmirHajibeygi/Fin-Heat-Transfer-2D) · [3D fin study](https://github.com/AmirHajibeygi/Fin-Heat-Transfer-3D)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 ## Project overview
